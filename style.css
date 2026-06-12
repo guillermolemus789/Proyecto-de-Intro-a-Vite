@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #242424;
+  color: rgba(255, 255, 255, 0.87);
+}
+
+#app {
+  text-align: center;
+  background: #1a1a1a;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  max-width: 400px;
+  width: 100%;
+}
+
+.input-group {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #555;
+  background-color: #333;
+  color: white;
+  width: 150px;
+  text-align: center;
+}
+
+input:focus {
+  outline: none;
+  border-color: #646cff;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  background-color: #646cff;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #535bf2;
+}
+
+button:disabled {
+  background-color: #444;
+  color: #888;
+  cursor: not-allowed;
+}
+
+#message {
+  font-size: 1.2rem;
+  font-weight: bold;
+  min-height: 1.5rem;
+  margin-bottom: 5px;
+}
+
+#attempts {
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+#restartButton {
+  background-color: #42b883;
+}
+
+#restartButton:hover {
+  background-color: #33a06f;
+}
